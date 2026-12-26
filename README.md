@@ -96,7 +96,7 @@ multilabel-chest-xray/
 │
 ├── README.md
 ├── notebooks/
-│   └── chexry-2.ipynb
+│   └── multilabel-chexry
 │
 ├── src/
 │   ├── dataset.py
